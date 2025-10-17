@@ -1,0 +1,2 @@
+# Thuglife
+be carefulk
